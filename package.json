@@ -1,0 +1,35 @@
+{
+  "name": "session-1-jest-fundamentals",
+  "version": "1.0.0",
+  "description": "Hands-on Jest tutorial: unit testing, async, mocks, and Supertest API testing.",
+  "main": "src/api/booksApi.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "start": "node src/api/server.js"
+  },
+  "keywords": [
+    "jest",
+    "supertest",
+    "testing",
+    "csen406"
+  ],
+  "author": "Software Engineering Course - GIU",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "verbose": true,
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/api/server.js"
+    ]
+  }
+}
